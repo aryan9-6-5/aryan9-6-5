@@ -6,9 +6,9 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio-three-nu-8icujkpvzv.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-portfolio-dark.svg" /><img src="./assets/link-portfolio-light.svg" alt="Portfolio" /></picture></a>
-  <a href="https://www.linkedin.com/in/aryan965/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg" /><img src="./assets/link-linkedin-light.svg" alt="LinkedIn" /></picture></a>
-  <a href="mailto:965aryanhanumakonda@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-email-dark.svg" /><img src="./assets/link-email-light.svg" alt="Email" /></picture></a>
+  <a href="https://portfolio-three-nu-8icujkpvzv.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-portfolio-icon-dark.svg" /><img src="./assets/link-portfolio-icon-light.svg" alt="Portfolio" /></picture></a>
+  <a href="https://www.linkedin.com/in/aryan965/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-icon-dark.svg" /><img src="./assets/link-linkedin-icon-light.svg" alt="LinkedIn" /></picture></a>
+  <a href="mailto:965aryanhanumakonda@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-email-icon-dark.svg" /><img src="./assets/link-email-icon-light.svg" alt="Email" /></picture></a>
 </p>
 
 <br />
