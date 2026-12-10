@@ -85,7 +85,10 @@ def esc(s):
 
 def card(theme, s, css):
     c = THEMES[theme]
-    nums = [("commits this year", s["commits"]), ("repositories", s["repos"]), ("stars earned", s["stars"]), ("pull requests", s["prs"])]
+    def p(n, one, many):
+        return (n, one if n == 1 else many)
+    nums = [(lab, v) for v, lab in [p(s["commits"], "commit this year", "commits this year"), p(s["repos"], "repository", "repositories"),
+                                     p(s["stars"], "star earned", "stars earned"), p(s["prs"], "pull request", "pull requests")]]
     g = ""
     for i, (label, val) in enumerate(nums):
         x = 40 + (i % 2) * 190
