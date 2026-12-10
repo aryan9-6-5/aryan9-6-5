@@ -1,59 +1,77 @@
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=hey%2C+I'm+Aryan+%F0%9F%91%8B;I+ask+%22why%22+more+than+%22how%22;AI%2FML+%C2%B7+Hyderabad;currently%3A+reading+more+than+I+planned" alt="Typing intro" />
-
-**CS student, AI/ML specialisation, chronic over-reader.**
-I open one paper, and three tabs later I'm reading the one it was arguing with.
-
-</div>
-
----
-
-### how I work
-
-I don't really have a method. I have a loop, and it looks like this:
-
-```
-  ┌─► 1. something bugs me      "why does this even work?"
-  │   2. I go down the hole     docs → paper → the paper it cites → a 2014 forum thread
-  │   3. I build the smallest   one version that could easily be wrong
-  │      version that could
-  │      be wrong
-  │   4. I try to break it      the bug is usually where the lesson is
-  │   5. I write it down        if I can't explain it simply, I haven't got it yet
-  └── 6. a new "why" shows up   (it always does)
-```
-
-A few rules I try to keep:
-
-- **Understand before I optimise.** A model I can't explain is a model I can't fix.
-- **Ship the rough version.** Real users find problems that I'd never think of.
-- **Say "I don't know yet" out loud.** It's the fastest way to find out.
-- **Leave the trail.** Half-finished repos here are notes, not abandoned ideas.
-
-### what I reach for
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,java,fastapi,postgres,docker,aws,react,ts&perline=9" alt="Python, PyTorch, Java, FastAPI, Postgres, Docker, AWS, React, TypeScript" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <img src="./assets/hero-light.svg" width="100%" alt="Hi! I'm Aryan, an AI/ML engineer, full-stack developer, data engineer, ML systems builder and researcher. Final-year computer science student in Hyderabad. I turn curious ideas into things people can actually use." />
+  </picture>
 </p>
 
-### a few things I've built
-
-| project | what it is |
-|---|---|
-| [**MedTech-Suite**](https://github.com/aryan9-6-5/MedTech-Suite) | tech for healthcare workflows |
-| [**game_data_analysis**](https://github.com/aryan9-6-5/game_data_analysis) | digging into game data to find what the numbers say |
-| [**Smart_Event_Registration**](https://github.com/aryan9-6-5/Smart_Event_Registration) | making event sign-ups less painful |
-
-### off the clock
-
-Watching cricket, and defending a long, detailed theory about where *Game of Thrones* went wrong. Ask me at your own risk.
-
-### say hi
-
 <p align="center">
-  <a href="https://portfolio-three-nu-8icujkpvzv.vercel.app"><img src="https://img.shields.io/badge/portfolio-visit-58A6FF?style=for-the-badge" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/aryan965/"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://portfolio-three-nu-8icujkpvzv.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-portfolio-dark.svg" /><img src="./assets/link-portfolio-light.svg" alt="Portfolio" /></picture></a>
+  <a href="https://www.linkedin.com/in/aryan965/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg" /><img src="./assets/link-linkedin-light.svg" alt="LinkedIn" /></picture></a>
+  <a href="mailto:965aryanhanumakonda@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-email-dark.svg" /><img src="./assets/link-email-light.svg" alt="Email" /></picture></a>
 </p>
 
-<p align="center"><i>Into ML, interpretability or just good software? Tell me what got you hooked. I collect those stories.</i></p>
+<br />
+
+## Selected projects
+
+<p align="center">
+  <a href="https://github.com/aryan9-6-5/MultiModelRag">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/ticket-rag-dark.svg" />
+    <img src="./assets/ticket-rag-light.svg" width="100%" alt="Multimodal RAG: search across PDFs and images with CLIP embeddings, Qdrant vector search and reranking." />
+  </picture>
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/aryan9-6-5/VLRFCM-TaskFlux">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/ticket-taskflux-dark.svg" />
+    <img src="./assets/ticket-taskflux-light.svg" width="100%" alt="TaskFlux: a vision-language-action framework (OpenVLA + LoRA) so robot arms adapt safely to mid-assembly changes." />
+  </picture>
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/aryan9-6-5/NeuroCog">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/ticket-neurocog-dark.svg" />
+    <img src="./assets/ticket-neurocog-light.svg" width="100%" alt="NeuroCog: a spiking neural network cognitive model built on leaky integrate-and-fire neurons and surrogate gradients." />
+  </picture>
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/aryan9-6-5/NexusMart">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/ticket-nexusmart-dark.svg" />
+    <img src="./assets/ticket-nexusmart-light.svg" width="100%" alt="NexusMart: a single-node retail analytics lakehouse that queries 31.8M+ rows in under a second." />
+  </picture>
+  </a>
+</p>
+
+<br />
+
+## On GitHub
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+    <img src="./assets/stats-light.svg" width="100%" alt="GitHub stats for aryan9-6-5: commits this year, repositories, stars, pull requests and top languages. Refreshed daily." />
+  </picture>
+</p>
+
+<br />
+
+## Tools I build with
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/bag-dark.svg" />
+    <img src="./assets/bag-light.svg" width="100%" alt="PyTorch, FastAPI, Postgres, Docker, AWS, React" />
+  </picture>
+</p>
+
+<br />
+
+<p align="center">
+  <i>Off the clock: cricket, and a long, detailed theory about where Game of Thrones went wrong.<br/>Into ML, interpretability or good software? Tell me what got you hooked. I collect those stories.</i>
+</p>
